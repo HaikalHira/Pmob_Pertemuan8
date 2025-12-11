@@ -1,0 +1,49 @@
+{
+  "project_info": {
+    "project_number": "168784441476",
+    "firebase_url": "https://pmob-180-haikal-hira-default-rtdb.asia-southeast1.firebasedatabase.app",
+    "project_id": "pmob-180-haikal-hira",
+    "storage_bucket": "pmob-180-haikal-hira.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:168784441476:android:3911a52e902d16dfd092d1",
+        "android_client_info": {
+          "package_name": "com.ekal.pertemuan8_180_haikal_hira"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDBlLJJ-1JbHs3ippXc2glbwHTjPn3P8G0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:168784441476:android:33d0d9d32ee3a656d092d1",
+        "android_client_info": {
+          "package_name": "com.ekal.post_pertemuan8"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDBlLJJ-1JbHs3ippXc2glbwHTjPn3P8G0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
